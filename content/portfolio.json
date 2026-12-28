@@ -617,7 +617,7 @@
         },
         {
           "media": "/assets/uploads/copy_62ADE126-B8FB-4737-BE51-3B58AAFFFE31.mov",
-          "media_type": "image",
+          "media_type": "video",
           "poster": "",
           "alt_ru": "",
           "alt_en": ""
@@ -625,22 +625,6 @@
       ],
       "size": "standard",
       "cover_focus": "50% 50%"
-    },
-    {
-      "id": "reflections",
-      "published": true,
-      "category": "archive",
-      "title_ru": "Отражения",
-      "title_en": "Reflections",
-      "meta_ru": "текстура ночи",
-      "meta_en": "texture of night",
-      "alt_ru": "Ночные отражения",
-      "alt_en": "Night reflections",
-      "media": "/assets/media/project-07.jpg",
-      "media_type": "image",
-      "album": [],
-      "size": "standard",
-      "cover_focus": ""
     }
   ]
 }
