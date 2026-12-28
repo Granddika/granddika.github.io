@@ -1,467 +1,646 @@
 {
   "projects": [
     {
-      "size": "large",
-      "meta_en": "episodes 1–2",
-      "media": "/assets/uploads/series-cover.jpg",
-      "title_ru": "Мини-сериал",
-      "published": false,
-      "title_en": "Mini-series",
-      "media_type": "image",
-      "alt_ru": "Кадр из мини-сериала",
       "id": "mini-series",
-      "meta_ru": "серии 1–2",
+      "published": false,
       "category": "animation",
-      "alt_en": "Mini-series still"
+      "title_ru": "Мини-сериал",
+      "title_en": "Mini-series",
+      "meta_ru": "серии 1–2",
+      "meta_en": "episodes 1–2",
+      "alt_ru": "Кадр из мини-сериала",
+      "alt_en": "Mini-series still",
+      "media": "/assets/uploads/series-cover.jpg",
+      "media_type": "image",
+      "album": [],
+      "size": "large",
+      "cover_focus": ""
     },
     {
-      "size": "standard",
-      "meta_en": "snippets · music videos · lip-sync",
-      "media": "/assets/uploads/clips-cover.jpg",
-      "title_ru": "Клипы и сниппеты",
-      "published": true,
-      "title_en": "Music videos & snippets",
-      "media_type": "image",
-      "alt_ru": "Клипы и сниппеты",
       "id": "clips",
-      "meta_ru": "сниппеты · клипы · липсинк",
+      "published": true,
       "category": "clips",
+      "title_ru": "Клипы и сниппеты",
+      "title_en": "Music videos & snippets",
+      "meta_ru": "сниппеты · клипы · липсинк",
+      "meta_en": "snippets · music videos · lip-sync",
+      "alt_ru": "Клипы и сниппеты",
       "alt_en": "Music videos & snippets",
-      "cover_focus": "50% 15%",
+      "media": "/assets/uploads/clips-cover.jpg",
+      "media_type": "image",
       "album": [
         {
-          "media_type": "video",
           "media": "/assets/uploads/clips-01.mp4",
+          "media_type": "video",
           "poster": "/assets/uploads/clips-01.jpg",
           "alt_ru": "Miyagi — No Contest, AI-сниппет",
           "alt_en": "Miyagi — No Contest, AI snippet"
         },
         {
-          "media_type": "video",
           "media": "/assets/uploads/clips-02.mp4",
+          "media_type": "video",
           "poster": "/assets/uploads/clips-02.jpg",
           "alt_ru": "Сниппет на берегу океана",
           "alt_en": "Oceanside snippet"
         }
-      ]
+      ],
+      "size": "standard",
+      "cover_focus": "50% 15%"
     },
     {
-      "size": "standard",
-      "meta_en": "animated films · mini-series",
-      "media": "/assets/uploads/anim-cover2.jpg",
-      "title_ru": "Мультфильмы и сериалы",
-      "published": true,
-      "title_en": "Animation & series",
-      "media_type": "image",
-      "alt_ru": "Мультфильмы и сериалы",
       "id": "animation",
-      "meta_ru": "мультфильмы · мини-сериалы",
+      "published": true,
       "category": "animation",
+      "title_ru": "Мультфильмы и сериалы",
+      "title_en": "Animation & series",
+      "meta_ru": "мультфильмы · мини-сериалы",
+      "meta_en": "animated films · mini-series",
+      "alt_ru": "Мультфильмы и сериалы",
       "alt_en": "Animation & series",
+      "media": "/assets/uploads/anim-cover2.jpg",
+      "media_type": "image",
       "album": [
         {
-          "media_type": "video",
           "media": "/assets/uploads/anim-01.mp4",
+          "media_type": "video",
           "poster": "/assets/uploads/anim-01.jpg",
           "alt_ru": "Персик, серия 1",
           "alt_en": "Peach, episode 1"
         },
         {
-          "media_type": "video",
           "media": "/assets/uploads/anim-02.mp4",
+          "media_type": "video",
           "poster": "/assets/uploads/anim-02.jpg",
           "alt_ru": "Персик, серия 2",
           "alt_en": "Peach, episode 2"
         },
         {
-          "media_type": "video",
           "media": "/assets/uploads/series-01.mp4",
+          "media_type": "video",
           "poster": "/assets/uploads/series-01.jpg",
           "alt_ru": "Сериал, серия 1",
           "alt_en": "Series, episode 1"
         },
         {
-          "media_type": "video",
           "media": "/assets/uploads/series-02.mp4",
+          "media_type": "video",
           "poster": "/assets/uploads/series-02.jpg",
           "alt_ru": "Сериал, серия 2",
           "alt_en": "Series, episode 2"
         },
         {
-          "media_type": "video",
           "media": "/assets/uploads/anim-04.mp4",
+          "media_type": "video",
           "poster": "/assets/uploads/anim-04.jpg",
           "alt_ru": "Фэнтези-история, часть 1",
           "alt_en": "Fantasy story, part 1"
         },
         {
-          "media_type": "video",
           "media": "/assets/uploads/anim-05.mp4",
+          "media_type": "video",
           "poster": "/assets/uploads/anim-05.jpg",
           "alt_ru": "Фэнтези-история, часть 2",
           "alt_en": "Fantasy story, part 2"
         },
         {
-          "media_type": "video",
           "media": "/assets/uploads/anim-06.mp4",
+          "media_type": "video",
           "poster": "/assets/uploads/anim-06.jpg",
           "alt_ru": "Фэнтези-история",
           "alt_en": "Fantasy story"
         },
         {
-          "media_type": "video",
           "media": "/assets/uploads/anim-03.mp4",
+          "media_type": "video",
           "poster": "/assets/uploads/anim-03.jpg",
           "alt_ru": "Девушка и кот",
           "alt_en": "The girl and the cat"
         },
         {
-          "media_type": "video",
           "media": "/assets/uploads/anim-07.mp4",
+          "media_type": "video",
           "poster": "/assets/uploads/anim-07.jpg",
           "alt_ru": "Кровавая Императрица — тизер 2",
           "alt_en": "The Crimson Empress — teaser 2"
         },
         {
-          "media_type": "video",
           "media": "/assets/uploads/anim-08.mp4",
+          "media_type": "video",
           "poster": "/assets/uploads/anim-08.jpg",
           "alt_ru": "Кровавая Императрица — часть 1",
           "alt_en": "The Crimson Empress — Part I"
         },
         {
-          "media_type": "video",
           "media": "/assets/uploads/anim-09.mp4",
+          "media_type": "video",
           "poster": "/assets/uploads/anim-09.jpg",
           "alt_ru": "Кровавая Императрица — часть 2: Падение Аурелии",
           "alt_en": "The Crimson Empress — Part II: The Fall of Aurelia"
         }
-      ]
+      ],
+      "size": "standard",
+      "cover_focus": ""
     },
     {
-      "size": "standard",
-      "meta_en": "Reels · TikTok · trends",
-      "media": "/assets/uploads/viral-cover.jpg",
-      "title_ru": "Вирусные ролики Reels/TikTok",
-      "published": true,
-      "title_en": "Viral Reels / TikTok",
-      "media_type": "image",
-      "alt_ru": "Вирусные ролики Reels/TikTok",
       "id": "viral",
-      "meta_ru": "Reels · TikTok · тренды",
+      "published": true,
       "category": "viral",
+      "title_ru": "Вирусные ролики Reels/TikTok",
+      "title_en": "Viral Reels / TikTok",
+      "meta_ru": "Reels · TikTok · тренды",
+      "meta_en": "Reels · TikTok · trends",
+      "alt_ru": "Вирусные ролики Reels/TikTok",
       "alt_en": "Viral Reels / TikTok",
+      "media": "/assets/uploads/viral-cover.jpg",
+      "media_type": "image",
       "album": [
         {
-          "media_type": "video",
           "media": "/assets/uploads/viral-01.mp4",
-          "poster": "/assets/uploads/viral-01.jpg"
+          "media_type": "video",
+          "poster": "/assets/uploads/viral-01.jpg",
+          "alt_ru": "",
+          "alt_en": ""
         },
         {
-          "media_type": "video",
           "media": "/assets/uploads/viral-02.mp4",
-          "poster": "/assets/uploads/viral-02.jpg"
+          "media_type": "video",
+          "poster": "/assets/uploads/viral-02.jpg",
+          "alt_ru": "",
+          "alt_en": ""
         },
         {
-          "media_type": "video",
           "media": "/assets/uploads/viral-03.mp4",
-          "poster": "/assets/uploads/viral-03.jpg"
+          "media_type": "video",
+          "poster": "/assets/uploads/viral-03.jpg",
+          "alt_ru": "",
+          "alt_en": ""
         },
         {
-          "media_type": "video",
           "media": "/assets/uploads/viral-04.mp4",
-          "poster": "/assets/uploads/viral-04.jpg"
+          "media_type": "video",
+          "poster": "/assets/uploads/viral-04.jpg",
+          "alt_ru": "",
+          "alt_en": ""
         },
         {
-          "media_type": "video",
           "media": "/assets/uploads/viral-05.mp4",
-          "poster": "/assets/uploads/viral-05.jpg"
+          "media_type": "video",
+          "poster": "/assets/uploads/viral-05.jpg",
+          "alt_ru": "",
+          "alt_en": ""
         },
         {
-          "media_type": "video",
           "media": "/assets/uploads/viral-06.mp4",
-          "poster": "/assets/uploads/viral-06.jpg"
+          "media_type": "video",
+          "poster": "/assets/uploads/viral-06.jpg",
+          "alt_ru": "",
+          "alt_en": ""
         },
         {
-          "media_type": "video",
           "media": "/assets/uploads/viral-07.mp4",
-          "poster": "/assets/uploads/viral-07.jpg"
+          "media_type": "video",
+          "poster": "/assets/uploads/viral-07.jpg",
+          "alt_ru": "",
+          "alt_en": ""
         },
         {
-          "media_type": "video",
           "media": "/assets/uploads/viral-08.mp4",
-          "poster": "/assets/uploads/viral-08.jpg"
+          "media_type": "video",
+          "poster": "/assets/uploads/viral-08.jpg",
+          "alt_ru": "",
+          "alt_en": ""
         },
         {
-          "media_type": "video",
           "media": "/assets/uploads/viral-09.mp4",
-          "poster": "/assets/uploads/viral-09.jpg"
+          "media_type": "video",
+          "poster": "/assets/uploads/viral-09.jpg",
+          "alt_ru": "",
+          "alt_en": ""
         },
         {
-          "media_type": "video",
           "media": "/assets/uploads/viral-10.mp4",
-          "poster": "/assets/uploads/viral-10.jpg"
+          "media_type": "video",
+          "poster": "/assets/uploads/viral-10.jpg",
+          "alt_ru": "",
+          "alt_en": ""
         },
         {
-          "media_type": "video",
           "media": "/assets/uploads/viral-11.mp4",
-          "poster": "/assets/uploads/viral-11.jpg"
+          "media_type": "video",
+          "poster": "/assets/uploads/viral-11.jpg",
+          "alt_ru": "",
+          "alt_en": ""
         },
         {
-          "media_type": "video",
           "media": "/assets/uploads/viral-13.mp4",
-          "poster": "/assets/uploads/viral-13.jpg"
+          "media_type": "video",
+          "poster": "/assets/uploads/viral-13.jpg",
+          "alt_ru": "",
+          "alt_en": ""
         },
         {
-          "media_type": "video",
           "media": "/assets/uploads/viral-14.mp4",
-          "poster": "/assets/uploads/viral-14.jpg"
+          "media_type": "video",
+          "poster": "/assets/uploads/viral-14.jpg",
+          "alt_ru": "",
+          "alt_en": ""
         },
         {
-          "media_type": "video",
           "media": "/assets/uploads/viral-15.mp4",
-          "poster": "/assets/uploads/viral-15.jpg"
+          "media_type": "video",
+          "poster": "/assets/uploads/viral-15.jpg",
+          "alt_ru": "",
+          "alt_en": ""
         },
         {
-          "media_type": "video",
           "media": "/assets/uploads/viral-16.mp4",
-          "poster": "/assets/uploads/viral-16.jpg"
-        }
-      ]
-    },
-    {
-      "size": "standard",
-      "meta_en": "portraits · looks",
-      "media": "/assets/uploads/photo-cover.jpg",
-      "title_ru": "Нейрофотосессии",
-      "published": true,
-      "title_en": "AI photoshoots",
-      "media_type": "image",
-      "alt_ru": "Нейрофотосессии",
-      "id": "photoshoots",
-      "meta_ru": "портреты · образы",
-      "category": "photo",
-      "alt_en": "AI photoshoots",
-      "album": [
-        {
-          "media_type": "image",
-          "media": "/assets/uploads/soyuz-0418f4e5-0ac3-4de6-9e21-fc950be58ba7.jpg"
-        },
-        {
-          "media_type": "image",
-          "media": "/assets/uploads/img_6480.jpeg"
-        },
-        {
-          "media_type": "image",
-          "media": "/assets/uploads/img_6496.png"
-        },
-        {
-          "media_type": "image",
-          "media": "/assets/uploads/img_6486.jpeg"
-        },
-        {
-          "media_type": "image",
-          "media": "/assets/uploads/img_6482.jpeg"
-        },
-        {
-          "media_type": "image",
-          "media": "/assets/uploads/img_6493.jpeg"
-        },
-        {
-          "media_type": "image",
-          "media": "/assets/uploads/img_6491.jpeg"
-        },
-        {
-          "media_type": "image",
-          "media": "/assets/uploads/img_6492.jpeg"
-        },
-        {
-          "media_type": "image",
-          "media": "/assets/uploads/photo-09.jpg"
-        },
-        {
-          "media_type": "image",
-          "media": "/assets/uploads/photo-10.jpg"
-        },
-        {
-          "media_type": "image",
-          "media": "/assets/uploads/photo-11.jpg"
-        },
-        {
-          "media_type": "image",
-          "media": "/assets/uploads/photo-12.jpg"
-        },
-        {
-          "media_type": "image",
-          "media": "/assets/uploads/photo-13.jpg"
-        },
-        {
-          "media_type": "image",
-          "media": "/assets/uploads/photo-14.jpg"
-        },
-        {
-          "media_type": "image",
-          "media": "/assets/uploads/photo-15.jpg"
-        },
-        {
-          "media_type": "image",
-          "media": "/assets/uploads/photo-16.jpg"
-        },
-        {
-          "media_type": "image",
-          "media": "/assets/uploads/photo-17.jpg"
-        },
-        {
-          "media_type": "image",
-          "media": "/assets/uploads/photo-18.jpg"
-        },
-        {
-          "media_type": "image",
-          "media": "/assets/uploads/photo-19.jpg"
-        },
-        {
-          "media_type": "image",
-          "media": "/assets/uploads/photo-20.jpg"
-        },
-        {
-          "media_type": "image",
-          "media": "/assets/uploads/photo-21.jpg"
-        },
-        {
-          "media_type": "image",
-          "media": "/assets/uploads/photo-22.jpg"
-        },
-        {
-          "media_type": "image",
-          "media": "/assets/uploads/photo-23.jpg"
-        },
-        {
-          "media_type": "image",
-          "media": "/assets/uploads/photo-24.jpg"
-        },
-        {
-          "media_type": "image",
-          "media": "/assets/uploads/photo-25.jpg"
-        },
-        {
-          "media_type": "image",
-          "media": "/assets/uploads/photo-26.jpg"
-        },
-        {
-          "media_type": "image",
-          "media": "/assets/uploads/photo-27.jpg"
-        },
-        {
-          "media_type": "image",
-          "media": "/assets/uploads/photo-28.jpg"
-        },
-        {
-          "media_type": "image",
-          "media": "/assets/uploads/photo-29.jpg"
-        },
-        {
-          "media_type": "image",
-          "media": "/assets/uploads/photo-30.jpg"
-        },
-        {
-          "media_type": "image",
-          "media": "/assets/uploads/photo-31.jpg"
-        },
-        {
-          "media_type": "image",
-          "media": "/assets/uploads/photo-32.jpg"
-        },
-        {
-          "media_type": "image",
-          "media": "/assets/uploads/photo-33.jpg"
-        },
-        {
-          "media_type": "image",
-          "media": "/assets/uploads/photo-34.jpg"
-        },
-        {
-          "media_type": "image",
-          "media": "/assets/uploads/photo-35.jpg"
-        },
-        {
-          "media_type": "image",
-          "media": "/assets/uploads/photo-36.jpg"
-        },
-        {
-          "media_type": "image",
-          "media": "/assets/uploads/photo-37.jpg"
-        },
-        {
-          "media_type": "image",
-          "media": "/assets/uploads/photo-38.jpg"
-        },
-        {
-          "media_type": "image",
-          "media": "/assets/uploads/photo-39.jpg"
-        },
-        {
-          "media_type": "image",
-          "media": "/assets/uploads/photo-40.jpg"
-        },
-        {
-          "media_type": "image",
-          "media": "/assets/uploads/photo-41.jpg"
-        },
-        {
-          "media_type": "image",
-          "media": "/assets/uploads/photo-42.jpg"
-        },
-        {
-          "media_type": "image",
-          "media": "/assets/uploads/photo-43.jpg"
-        },
-        {
-          "media_type": "image",
-          "media": "/assets/uploads/photo-44.jpg"
-        },
-        {
-          "media_type": "image",
-          "media": "/assets/uploads/photo-45.jpg"
-        }
-      ]
-    },
-    {
-      "size": "standard",
-      "meta_en": "portraits in motion",
-      "media": "/assets/uploads/video-portraits-cover-film.jpg",
-      "title_ru": "Видеопортреты",
-      "published": true,
-      "title_en": "Video Portraits",
-      "media_type": "image",
-      "alt_ru": "Три кадра видеопортрета на стекле и малиновая голограмма киноленты",
-      "id": "video-portraits",
-      "meta_ru": "портреты в движении",
-      "category": "video-portraits",
-      "alt_en": "Three video portrait frames on glass with a raspberry film-strip hologram",
-      "cover_focus": "50% 50%",
-      "album": [
-        {
           "media_type": "video",
+          "poster": "/assets/uploads/viral-16.jpg",
+          "alt_ru": "",
+          "alt_en": ""
+        }
+      ],
+      "size": "standard",
+      "cover_focus": ""
+    },
+    {
+      "id": "photoshoots",
+      "published": true,
+      "category": "photo",
+      "title_ru": "Нейрофотосессии",
+      "title_en": "AI photoshoots",
+      "meta_ru": "портреты · образы",
+      "meta_en": "portraits · looks",
+      "alt_ru": "Нейрофотосессии",
+      "alt_en": "AI photoshoots",
+      "media": "/assets/uploads/photo-cover.jpg",
+      "media_type": "image",
+      "album": [
+        {
+          "media": "/assets/uploads/soyuz-0418f4e5-0ac3-4de6-9e21-fc950be58ba7.jpg",
+          "media_type": "image",
+          "poster": "",
+          "alt_ru": "",
+          "alt_en": ""
+        },
+        {
+          "media": "/assets/uploads/img_6480.jpeg",
+          "media_type": "image",
+          "poster": "",
+          "alt_ru": "",
+          "alt_en": ""
+        },
+        {
+          "media": "/assets/uploads/img_6496.png",
+          "media_type": "image",
+          "poster": "",
+          "alt_ru": "",
+          "alt_en": ""
+        },
+        {
+          "media": "/assets/uploads/img_6486.jpeg",
+          "media_type": "image",
+          "poster": "",
+          "alt_ru": "",
+          "alt_en": ""
+        },
+        {
+          "media": "/assets/uploads/img_6482.jpeg",
+          "media_type": "image",
+          "poster": "",
+          "alt_ru": "",
+          "alt_en": ""
+        },
+        {
+          "media": "/assets/uploads/img_6493.jpeg",
+          "media_type": "image",
+          "poster": "",
+          "alt_ru": "",
+          "alt_en": ""
+        },
+        {
+          "media": "/assets/uploads/img_6491.jpeg",
+          "media_type": "image",
+          "poster": "",
+          "alt_ru": "",
+          "alt_en": ""
+        },
+        {
+          "media": "/assets/uploads/img_6492.jpeg",
+          "media_type": "image",
+          "poster": "",
+          "alt_ru": "",
+          "alt_en": ""
+        },
+        {
+          "media": "/assets/uploads/photo-09.jpg",
+          "media_type": "image",
+          "poster": "",
+          "alt_ru": "",
+          "alt_en": ""
+        },
+        {
+          "media": "/assets/uploads/photo-10.jpg",
+          "media_type": "image",
+          "poster": "",
+          "alt_ru": "",
+          "alt_en": ""
+        },
+        {
+          "media": "/assets/uploads/photo-11.jpg",
+          "media_type": "image",
+          "poster": "",
+          "alt_ru": "",
+          "alt_en": ""
+        },
+        {
+          "media": "/assets/uploads/photo-12.jpg",
+          "media_type": "image",
+          "poster": "",
+          "alt_ru": "",
+          "alt_en": ""
+        },
+        {
+          "media": "/assets/uploads/photo-13.jpg",
+          "media_type": "image",
+          "poster": "",
+          "alt_ru": "",
+          "alt_en": ""
+        },
+        {
+          "media": "/assets/uploads/photo-14.jpg",
+          "media_type": "image",
+          "poster": "",
+          "alt_ru": "",
+          "alt_en": ""
+        },
+        {
+          "media": "/assets/uploads/photo-15.jpg",
+          "media_type": "image",
+          "poster": "",
+          "alt_ru": "",
+          "alt_en": ""
+        },
+        {
+          "media": "/assets/uploads/photo-16.jpg",
+          "media_type": "image",
+          "poster": "",
+          "alt_ru": "",
+          "alt_en": ""
+        },
+        {
+          "media": "/assets/uploads/photo-17.jpg",
+          "media_type": "image",
+          "poster": "",
+          "alt_ru": "",
+          "alt_en": ""
+        },
+        {
+          "media": "/assets/uploads/photo-18.jpg",
+          "media_type": "image",
+          "poster": "",
+          "alt_ru": "",
+          "alt_en": ""
+        },
+        {
+          "media": "/assets/uploads/photo-19.jpg",
+          "media_type": "image",
+          "poster": "",
+          "alt_ru": "",
+          "alt_en": ""
+        },
+        {
+          "media": "/assets/uploads/photo-20.jpg",
+          "media_type": "image",
+          "poster": "",
+          "alt_ru": "",
+          "alt_en": ""
+        },
+        {
+          "media": "/assets/uploads/photo-21.jpg",
+          "media_type": "image",
+          "poster": "",
+          "alt_ru": "",
+          "alt_en": ""
+        },
+        {
+          "media": "/assets/uploads/photo-22.jpg",
+          "media_type": "image",
+          "poster": "",
+          "alt_ru": "",
+          "alt_en": ""
+        },
+        {
+          "media": "/assets/uploads/photo-23.jpg",
+          "media_type": "image",
+          "poster": "",
+          "alt_ru": "",
+          "alt_en": ""
+        },
+        {
+          "media": "/assets/uploads/photo-24.jpg",
+          "media_type": "image",
+          "poster": "",
+          "alt_ru": "",
+          "alt_en": ""
+        },
+        {
+          "media": "/assets/uploads/photo-25.jpg",
+          "media_type": "image",
+          "poster": "",
+          "alt_ru": "",
+          "alt_en": ""
+        },
+        {
+          "media": "/assets/uploads/photo-26.jpg",
+          "media_type": "image",
+          "poster": "",
+          "alt_ru": "",
+          "alt_en": ""
+        },
+        {
+          "media": "/assets/uploads/photo-27.jpg",
+          "media_type": "image",
+          "poster": "",
+          "alt_ru": "",
+          "alt_en": ""
+        },
+        {
+          "media": "/assets/uploads/photo-28.jpg",
+          "media_type": "image",
+          "poster": "",
+          "alt_ru": "",
+          "alt_en": ""
+        },
+        {
+          "media": "/assets/uploads/photo-29.jpg",
+          "media_type": "image",
+          "poster": "",
+          "alt_ru": "",
+          "alt_en": ""
+        },
+        {
+          "media": "/assets/uploads/photo-30.jpg",
+          "media_type": "image",
+          "poster": "",
+          "alt_ru": "",
+          "alt_en": ""
+        },
+        {
+          "media": "/assets/uploads/photo-31.jpg",
+          "media_type": "image",
+          "poster": "",
+          "alt_ru": "",
+          "alt_en": ""
+        },
+        {
+          "media": "/assets/uploads/photo-32.jpg",
+          "media_type": "image",
+          "poster": "",
+          "alt_ru": "",
+          "alt_en": ""
+        },
+        {
+          "media": "/assets/uploads/photo-33.jpg",
+          "media_type": "image",
+          "poster": "",
+          "alt_ru": "",
+          "alt_en": ""
+        },
+        {
+          "media": "/assets/uploads/photo-34.jpg",
+          "media_type": "image",
+          "poster": "",
+          "alt_ru": "",
+          "alt_en": ""
+        },
+        {
+          "media": "/assets/uploads/photo-35.jpg",
+          "media_type": "image",
+          "poster": "",
+          "alt_ru": "",
+          "alt_en": ""
+        },
+        {
+          "media": "/assets/uploads/photo-36.jpg",
+          "media_type": "image",
+          "poster": "",
+          "alt_ru": "",
+          "alt_en": ""
+        },
+        {
+          "media": "/assets/uploads/photo-37.jpg",
+          "media_type": "image",
+          "poster": "",
+          "alt_ru": "",
+          "alt_en": ""
+        },
+        {
+          "media": "/assets/uploads/photo-38.jpg",
+          "media_type": "image",
+          "poster": "",
+          "alt_ru": "",
+          "alt_en": ""
+        },
+        {
+          "media": "/assets/uploads/photo-39.jpg",
+          "media_type": "image",
+          "poster": "",
+          "alt_ru": "",
+          "alt_en": ""
+        },
+        {
+          "media": "/assets/uploads/photo-40.jpg",
+          "media_type": "image",
+          "poster": "",
+          "alt_ru": "",
+          "alt_en": ""
+        },
+        {
+          "media": "/assets/uploads/photo-41.jpg",
+          "media_type": "image",
+          "poster": "",
+          "alt_ru": "",
+          "alt_en": ""
+        },
+        {
+          "media": "/assets/uploads/photo-42.jpg",
+          "media_type": "image",
+          "poster": "",
+          "alt_ru": "",
+          "alt_en": ""
+        },
+        {
+          "media": "/assets/uploads/photo-43.jpg",
+          "media_type": "image",
+          "poster": "",
+          "alt_ru": "",
+          "alt_en": ""
+        },
+        {
+          "media": "/assets/uploads/photo-44.jpg",
+          "media_type": "image",
+          "poster": "",
+          "alt_ru": "",
+          "alt_en": ""
+        },
+        {
+          "media": "/assets/uploads/photo-45.jpg",
+          "media_type": "image",
+          "poster": "",
+          "alt_ru": "",
+          "alt_en": ""
+        }
+      ],
+      "size": "standard",
+      "cover_focus": ""
+    },
+    {
+      "id": "video-portraits",
+      "published": true,
+      "category": "video-portraits",
+      "title_ru": "Видеопортреты",
+      "title_en": "Video Portraits",
+      "meta_ru": "портреты в движении",
+      "meta_en": "portraits in motion",
+      "alt_ru": "Три кадра видеопортрета на стекле и малиновая голограмма киноленты",
+      "alt_en": "Three video portrait frames on glass with a raspberry film-strip hologram",
+      "media": "/assets/uploads/video-portraits-cover-film.jpg",
+      "media_type": "image",
+      "album": [
+        {
           "media": "/assets/uploads/video-portrait-01.mp4",
+          "media_type": "video",
           "poster": "/assets/uploads/video-portrait-01.jpg",
           "alt_ru": "Видеопортрет в красном с жемчужным ожерельем",
           "alt_en": "Video portrait in red with a pearl necklace"
+        },
+        {
+          "media": "/assets/uploads/copy_62ADE126-B8FB-4737-BE51-3B58AAFFFE31.mov",
+          "media_type": "image",
+          "poster": "",
+          "alt_ru": "",
+          "alt_en": ""
         }
-      ]
+      ],
+      "size": "standard",
+      "cover_focus": "50% 50%"
     },
     {
-      "size": "standard",
-      "meta_en": "texture of night",
-      "media": "/assets/media/project-07.jpg",
-      "title_ru": "Отражения",
-      "published": false,
-      "title_en": "Reflections",
-      "media_type": "image",
-      "alt_ru": "Ночные отражения",
       "id": "reflections",
-      "meta_ru": "текстура ночи",
+      "published": false,
       "category": "archive",
-      "alt_en": "Night reflections"
+      "title_ru": "Отражения",
+      "title_en": "Reflections",
+      "meta_ru": "текстура ночи",
+      "meta_en": "texture of night",
+      "alt_ru": "Ночные отражения",
+      "alt_en": "Night reflections",
+      "media": "/assets/media/project-07.jpg",
+      "media_type": "image",
+      "album": [],
+      "size": "standard",
+      "cover_focus": ""
     }
   ]
 }
