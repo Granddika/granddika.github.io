@@ -428,17 +428,17 @@
     {
       "size": "standard",
       "meta_en": "portraits in motion",
-      "media": "/assets/uploads/video-portrait-01.jpg",
+      "media": "/assets/uploads/video-portraits-cover-film.jpg",
       "title_ru": "Видеопортреты",
       "published": true,
       "title_en": "Video Portraits",
       "media_type": "image",
-      "alt_ru": "Видеопортрет в красном с жемчужным ожерельем",
+      "alt_ru": "Три кадра видеопортрета на стекле и малиновая голограмма киноленты",
       "id": "video-portraits",
       "meta_ru": "портреты в движении",
       "category": "video-portraits",
-      "alt_en": "Video portrait in red with a pearl necklace",
-      "cover_focus": "50% 15%",
+      "alt_en": "Three video portrait frames on glass with a raspberry film-strip hologram",
+      "cover_focus": "50% 50%",
       "album": [
         {
           "media_type": "video",
