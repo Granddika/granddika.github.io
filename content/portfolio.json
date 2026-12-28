@@ -427,6 +427,30 @@
     },
     {
       "size": "standard",
+      "meta_en": "portraits in motion",
+      "media": "/assets/uploads/video-portrait-01.jpg",
+      "title_ru": "Видеопортреты",
+      "published": true,
+      "title_en": "Video Portraits",
+      "media_type": "image",
+      "alt_ru": "Видеопортрет в красном с жемчужным ожерельем",
+      "id": "video-portraits",
+      "meta_ru": "портреты в движении",
+      "category": "video-portraits",
+      "alt_en": "Video portrait in red with a pearl necklace",
+      "cover_focus": "50% 15%",
+      "album": [
+        {
+          "media_type": "video",
+          "media": "/assets/uploads/video-portrait-01.mp4",
+          "poster": "/assets/uploads/video-portrait-01.jpg",
+          "alt_ru": "Видеопортрет в красном с жемчужным ожерельем",
+          "alt_en": "Video portrait in red with a pearl necklace"
+        }
+      ]
+    },
+    {
+      "size": "standard",
       "meta_en": "texture of night",
       "media": "/assets/media/project-07.jpg",
       "title_ru": "Отражения",
