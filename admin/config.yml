@@ -32,6 +32,7 @@ collections:
                   - { label: Мультфильмы и сериалы, value: animation }
                   - { label: Вирусные ролики Reels/TikTok, value: viral }
                   - { label: Нейрофотосессии, value: photo }
+                  - { label: Видеопортреты, value: video-portraits }
                   - { label: Архив (видно только во «Всё»), value: archive }
               - { label: Название работы — RU, name: title_ru, widget: string }
               - { label: Project title — EN, name: title_en, widget: string }
