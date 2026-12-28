@@ -628,7 +628,7 @@
     },
     {
       "id": "reflections",
-      "published": false,
+      "published": true,
       "category": "archive",
       "title_ru": "Отражения",
       "title_en": "Reflections",
